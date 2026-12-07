@@ -1,0 +1,25 @@
+name: mission_map_sandbox
+description: "Offline fictional map sandbox: draggable waypoints, editable zones, distance measurement and local JSON export."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+# No third-party packages: the canvas, geometry and JSON layer are written
+# against the Flutter SDK and the Flutter team's material_ui library only.
+dependencies:
+  flutter:
+    sdk: flutter
+  # The Material widget library, maintained by the Flutter team. Since
+  # Flutter 3.47 `package:flutter/material.dart` is a deprecated re-export of
+  # this package, so the app imports it directly.
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

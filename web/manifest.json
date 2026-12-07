@@ -1,0 +1,35 @@
+{
+    "name": "Mission Map Sandbox",
+    "short_name": "Map Sandbox",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F4EFE4",
+    "theme_color": "#1F6F5C",
+    "description": "Offline fictional map sandbox: draggable waypoints, editable zones, distance measurement and local JSON export.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
